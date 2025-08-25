@@ -1,0 +1,75 @@
+@use "../spacing" as *; // Stable
+@use "../config" as *;
+@use "../typography" as *;
+
+.form__header {
+    margin-bottom: 40px;
+}
+
+.form__heading {
+    margin-bottom: .25rem;
+    @include heading-03;
+    color: var(--text-primary);
+}
+
+.form__copy {
+    @include body-02;
+    color: var(--text-secondary);
+}
+
+.form__body>* {
+    margin-bottom: 32px;
+}
+
+.form__footer {
+    margin-top: 48px;
+}
+
+@mixin label {
+    display: inline-block;
+    @include label-01;
+    margin-bottom: .5rem;
+    color: var(--text-secondary);
+}
+
+@mixin helper-text {
+    @include helper-text-01;
+    margin-top: .25rem;
+    color: var(--text-helper);
+}
+
+.label {
+    @include label;
+}
+
+.helper-text {
+    @include helper-text;
+}
+
+@mixin field {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    height: var(--height, $spacing-09);
+    padding-left: $spacing-05;
+    padding-right: $spacing-05;
+    @include body-compact-01;
+    border: 1px solid var(--border-subtle);
+    border-radius: $border-radius;
+    color: var(--text-secondary);
+    background-color: var(--field);
+
+    &:focus-visible {
+        border-color: var(--focus);
+        box-shadow: inset 0 0 0 1px var(--focus), inset 0 0 0 2px var(--focus-inset);
+        outline: none;
+    }
+
+    &:read-only {
+        background-color: transparent;
+    }
+}
+
+.field {
+    @include field;
+}

@@ -1,0 +1,65 @@
+@use '../typography';
+@use '../grid';
+@use '../themes' as *;
+@use '../spacing' as *;
+
+// type: 4-12
+// nested: false
+.content-section {
+    @include grid.grid;
+    margin-top: $spacing-09;
+    margin-bottom: $spacing-10;
+
+    &__aside {
+        @include grid.col;
+        @include grid.col-sm-span-4;
+        @include grid.col-md-span-8;
+        @include grid.col-lg-span-4;
+    }
+
+    &__main {
+        @include grid.col;
+        @include grid.col-sm-span-4;
+        @include grid.col-md-span-8;
+        @include grid.col-lg-span-12;
+        @include grid.col-lg-start-5;
+    }
+}
+
+@mixin typography {
+    .content-section {
+        &__heading {
+            @include typography.heading-02;
+            padding-right: 2rem;
+        }
+
+        &__copy {
+            @include typography.body-02;
+            padding-right: 2rem;
+        }
+    }
+}
+
+@mixin test {
+    .content-section {
+        background-color: #d0e2ff;
+        outline: 1px dashed #78a9ff;
+
+        &>* {
+            background: #fff;
+            box-shadow: 0 0 0 1px #97c1ff;
+        }
+    }
+
+    .content-block {
+        background-color: #f6f2ff;
+        outline: 1px dashed #be95ff;
+
+        &>* {
+            background: #fff;
+            box-shadow: 0 0 0 1px #bb8eff;
+        }
+    }
+}
+
+@include typography;

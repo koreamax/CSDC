@@ -1,0 +1,16 @@
+@use '../typography';
+@use '../spacing' as *;
+@use '../themes' as *;
+
+.code-snippet {
+    @include typography.code-01;
+}
+
+.code-snippet--multi-line {
+    min-height: 18rem;
+    max-width: 48rem;
+    padding: 1rem 2.5rem 1rem 1rem;
+    background-color: var(--layer-01);
+    color: var(--text-primary);
+    font-family: var(--font-family-monospace);
+}

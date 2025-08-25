@@ -1,0 +1,20 @@
+
+<%
+    String userID = null;
+
+
+    Cookie[] cookies = request.getCookies();
+    if (cookies != null) {
+        for (Cookie cookie : cookies) {
+            if (cookie.getName().equals("userID")) {
+                userID = cookie.getValue();
+                break;
+            }
+        }
+    }
+/*
+     if (session.getAttribute("userID") !=null) { 
+       userID =(String)session.getAttribute("userID"); 
+     }
+*/     
+%>

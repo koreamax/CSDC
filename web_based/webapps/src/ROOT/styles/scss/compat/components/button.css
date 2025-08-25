@@ -1,0 +1,186 @@
+:root {
+    --button-padding-left: var(--spacing-05);
+    --button-padding-right: var(--spacing-05);
+}
+
+.btn {
+    --bs-btn-padding-x: 1rem;
+    --bs-btn-color: var(--link-primary);
+    --bs-btn-bg: transparent;
+    --bs-btn-border-width: 1px;
+    --bs-btn-hover-border-color: transparent;
+    --bs-btn-box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 1px 1px rgba(0, 0, 0, 0.075);
+}
+
+/* Base styles */
+.btn {
+    --button-border-width: 1px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: calc(var(--button-padding-left) - var(--button-border-width));
+    padding-right: calc(var(--button-padding-right) - var(--button-border-width));
+    font-size: var(--font-size-100);
+    text-align: center;
+    text-decoration: none;
+    vertical-align: middle;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+    border: var(--button-border-width) solid var(--button-container--border, transparent);
+    border-radius: .5rem;
+    background-color: var(--button-container--background-color, var(--button-primary));
+    color: var(--button-label--text-color, var(--text-on-color));
+    min-width: 4rem;
+    height: 3rem;
+    transition: color 70ms cubic-bezier(0.2, 0, 0.38, 0.9), background-color 70ms cubic-bezier(0.2, 0, 0.38, 0.9), border-color 70ms cubic-bezier(0.2, 0, 0.38, 0.9);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn {
+        transition: none;
+    }
+}
+
+.btn:hover {
+    --button-label--text-color: var(--button-label-hover--text-color, var(--text-on-color));
+    --button-icon--svg: var(--button-icon-hover--svg, unset);
+    --button-container--background-color: var(--button-container-hover--background-color, var(--button-primary-hover));
+}
+
+.btn-check:checked+.btn,
+:not(.btn-check)+.btn:active,
+.btn:first-child:active,
+.btn.active,
+.btn.show {
+    --button-label--text-color: var(--button-label-active--text-color, unset);
+    --button-icon--svg: var(--button-icon-active--svg, --button-icon--svg);
+    --button-container--background-color: var(--button-container-active--background-color, unset);
+}
+
+.btn:focus-visible {
+    outline: 0;
+}
+
+.btn img {
+    width: 1rem;
+    height: 1rem;
+    filter: var(--button-icon--svg, unset);
+    margin-left: .5rem;
+}
+
+.btn-primary {
+    --button-label--text-color: var(--text-on-color);
+    --button-icon--svg: var(--icon-on-color--filter);
+    --button-container--background-color: var(--button-primary);
+    --button-container-hover--background-color: var(--button-primary-hover);
+    --button-container-active--background-color: var(--button-primary-active);
+    --button-container-focus--border: var(--focus);
+    --button-container-focus--inset: var(--focus-inset);
+    --button-container-disabled--background-color: var(--button-disabled);
+    --button-label-disabled--text-color: var(--text-on-color-disabled);
+    --button-icon-disabled--svg: var(--icon-on-color-disabled);
+    --button-border-width: 0px;
+}
+
+.btn-primary:focus-visible {
+    box-shadow: inset 0 0 0 2px var(--button-container-focus--border), inset 0 0 0 3px var(--button-container-focus--inset);
+}
+
+.btn-secondary {
+    --button-label--text-color: var(--text-on-color);
+    --button-icon--svg: var(--icon-on-color--filter);
+    --button-container--background-color: var(--button-secondary);
+    --button-container-hover--background-color: var(--button-secondary-hover);
+    --button-container-active--background-color: var(--button-secondary-active);
+    --button-container-focus--border: var(--focus);
+    --button-container-focus--inset: var(--focus-inset);
+    --button-container-disabled--background-color: var(--button-disabled);
+    --button-label-disabled--text-color: var(--text-on-color-disabled);
+    --button-icon-disabled--svg: var(--icon-on-color-disabled);
+}
+
+.btn-tertiary {
+    --button-label--text-color: var(--button-tertiary);
+    --button-icon--svg: var(--button-tertiary--filter);
+    --button-container--background-color: transparent;
+    --button-container--border: var(--button-tertiary);
+    --button-label-hover--text-color: var(--text-inverse);
+    --button-icon-hover--svg: var(--icon-inverse--filter);
+    --button-container-hover--background-color: var(--button-tertiary-hover);
+    --button-label-active--text-color: var(--text-inverse);
+    --button-icon-active--svg: var(--icon-inverse--filter);
+    --button-container-active--background-color: var(--button-tertiary-active);
+    --button-container-focus--background-color: var(--button-tertiary-hover);
+    --button-container-focus--border: var(--focus);
+    --button-container-focus--inset: var(--focus-inset);
+    --button-label-disabled--text-color: var(--text-disabled);
+    --button-icon-disabled--svg: var(--icon-disabled);
+}
+
+.btn-tertiary:focus-visible {
+    --button-border-width: 0px;
+    background-color: var(--button-tertiary-hover);
+    color: var(--text-inverse);
+    box-shadow: inset 0 0 0 2px var(--button-container-focus--border), inset 0 0 0 3px var(--button-container-focus--inset);
+}
+
+.btn-ghost {
+    --button-label--text-color: var(--link-primary);
+    --button-icon--svg: var(--link-primary);
+    --button-container--background-color: transparent;
+    --button-label-hover--text-color: var(--link-primary-hover);
+    --button-icon-hover--svg: var(--link-primary-hover);
+    --button-container-hover--background-color: var(--background-hover);
+    --button-container-active--background-color: var(--background-active);
+    --button-container-focus--border: var(--focus);
+    --button-label-disabled--text-color: var(--text-disabled);
+    --button-icon-disabled--svg: var(--icon-disabled);
+}
+
+.btn-icon-only {
+    --button-icon--svg: var(--icon-primary);
+    --button-container--background-color: transparent;
+    --button-container-hover--background-color: var(--background-hover);
+    --button-container-active--background-color: var(--background-active);
+    --button-container-focus--border: var(--focus);
+    --button-container-selected--background-color: var(--background-selected);
+    --button-icon-disabled--svg: var(--icon-disabled);
+    --button-border-width: 0px;
+    width: 3rem;
+    height: 3rem;
+}
+
+.btn-icon-only img {
+    margin: 0;
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+.btn-icon-only:focus-visible {
+    box-shadow: inset 0 0 0 2px var(--button-container-focus--border);
+}
+
+.btn-danger {
+    --button-label--text-color: var(--text-on-color);
+    --button-icon--svg: var(--icon-on-color);
+    --button-container--background-color: var(--button-danger-primary);
+    --button-container-hover--background-color: var(--button-danger-hover);
+    --button-container-active--background-color: var(--button-danger-active);
+    --button-container-focus--border: var(--focus);
+    --button-container-focus--inset: var(--focus-inset);
+    --button-container-disabled--background-color: var(--button-disabled);
+    --button-label-disabled--text-color: var(--text-on-color-disabled);
+    --button-icon--svg: var(--icon-on-color-disabled);
+    --button-border-width: 0px;
+}
+
+/* Button sizes */
+.btn-sm {
+    height: 2rem;
+}
+
+.btn-md {
+    height: 2.5rem;
+}

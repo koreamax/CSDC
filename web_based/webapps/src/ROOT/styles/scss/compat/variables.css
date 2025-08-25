@@ -1,0 +1,45 @@
+/* Spacing */
+:root {
+  --spacing-05: 1rem;
+  --spacing-50: 2px;
+  --spacing-75: 4px;
+  --spacing-100: 8px;
+  --spacing-200: 12px;
+  --spacing-300: 16px;
+  --spacing-400: 24px;
+  --spacing-500: 32px;
+  --spacing-600: 40px;
+  --spacing-700: 48px;
+  --spacing-800: 64px;
+  --spacing-900: 80px;
+  --spacing-1000: 96px;
+}
+
+/* Typography */
+:root {
+  --font-family-sans-serif: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+  --font-family-serif: "IBM Plex Serif", Georgia, Times, serif;
+  --font-family-monospace: "IBM Plex Mono", Menlo, "DejaVu Sans Mono", "biutstream Vera Sans Mono", Courier, monospace;
+  --font-family: var(--font-family-sans-serif);
+  --font-weight: 400;
+  --line-height: 1.7;
+  --border-width: 1px;
+  --border-width--2px: 2px;
+  --font-size-50: 11px;
+  --font-size-75: 12px;
+  --font-size-100: 14px;
+  --font-size-200: 16px;
+  --font-size-300: 18px;
+  --font-size-400: 20px;
+  --font-size-500: 22px;
+  --font-size-600: 25px;
+  --font-size-700: 28px;
+  --font-size-800: 32px;
+  --font-size-900: 36px;
+  --font-size-1000: 40px;
+  --font-size-1100: 45px;
+  --font-size-1200: 50px;
+  --font-size-1300: 60px;
+  --border-radius: 8px;
+  font-size: 1rem;
+}

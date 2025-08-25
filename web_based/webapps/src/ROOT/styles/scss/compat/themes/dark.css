@@ -1,0 +1,167 @@
+/* background */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background: var(--gray-100);
+        --background-hover: rgba(var(--gray-50--rgb), 0.16);
+        --background-active: rgba(var(--gray-50--rgb), 0.4);
+        --background-selected: rgba(var(--gray-50--rgb), 0.24);
+        --background-selected-hover: rgba(var(--gray-50--rgb), 0.32);
+        --background-inverse: var(--gray-10);
+        --background-inverse-hover: var(--gray-hover-10);
+        --background-brand: var(--blue-60);
+    }
+
+    /* layer */
+    :root {
+        --layer-01: var(--gray-90);
+        --layer-02: var(--gray-80);
+        --layer-03: var(--gray-70);
+        --layer-hover-01: var(--gray-hover-90);
+        --layer-hover-02: var(--gray-hover-80);
+        --layer-hover-03: var(--gray-hover-70);
+        --layer-active-01: var(--gray-70);
+        --layer-active-02: var(--gray-60);
+        --layer-active-03: var(--gray-50);
+        --layer-selected-01: var(--gray-80);
+        --layer-selected-02: var(--gray-70);
+        --layer-selected-03: var(--gray-60);
+        --layer-selected-hover-01: var(--gray-hover-80);
+        --layer-selected-hover-02: var(--gray-hover-70);
+        --layer-selected-hover-03: var(--gray-hover-60);
+        --layer-selected-inverse: var(--gray-10);
+        --layer-selected-disabled: var(--gray-60);
+    }
+
+    /* layer-accent */
+    :root {
+        --layer-accent-01: var(--gray-80);
+        --layer-accent-02: var(--gray-70);
+        --layer-accent-03: var(--gray-60);
+        --layer-accent-hover-01: var(--gray-hover-80);
+        --layer-accent-hover-02: var(--gray-hover-70);
+        --layer-accent-hover-03: var(--gray-hover-60);
+        --layer-accent-active-01: var(--gray-70);
+        --layer-accent-active-02: var(--gray-50);
+        --layer-accent-active-03: var(--gray-80);
+    }
+
+    /* field */
+    :root {
+        --field-01: var(--gray-90);
+        --field-02: var(--gray-80);
+        --field-03: var(--gray-70);
+        --field-hover-01: var(--gray-hover-90);
+        --field-hover-02: var(--gray-hover-80);
+        --field-hover-03: var(--gray-hover-70);
+    }
+
+    /* border */
+    :root {
+        --border-interactive: var(--blue-50);
+        --border-subtle-00: var(--gray-80);
+        --border-subtle-01: var(--gray-80);
+        --border-subtle-02: var(--gray-70);
+        --border-subtle-03: var(--gray-60);
+        --border-subtle-selected-01: var(--gray-70);
+        --border-subtle-selected-02: var(--gray-60);
+        --border-subtle-selected-03: var(--gray-50);
+        --border-strong-01: var(--gray-60);
+        --border-strong-02: var(--gray-50);
+        --border-strong-03: var(--gray-40);
+        --border-tile-01: var(--gray-70);
+        --border-tile-02: var(--gray-60);
+        --border-tile-03: var(--gray-50);
+        --border-inverse: var(--gray-10);
+        --border-disabled: rgba(var(--gray-50--rgb), 0.5);
+    }
+
+    /* text */
+    :root {
+        --text-primary: var(--gray-10);
+        --text-secondary: var(--gray-30);
+        --text-placeholder: var(--gray-60);
+        --text-on-color: var(--white);
+        --text-on-color-disabled: rgba(var(--white--rgb), 0.25);
+        --text-helper: var(--gray-50);
+        --text-error: var(--red-40);
+        --text-inverse: var(--gray-100);
+        --text-disabled: rgba(var(--gray-10--rgb), 0.25);
+    }
+
+    /* link */
+    :root {
+        --link-primary: var(--blue-40);
+        --link-primary-hover: var(--blue-30);
+        --link-secondary: var(--blue-30);
+        --link-inverse: var(--blue-60);
+        --link-visited: var(--purple-40);
+    }
+
+    :root {
+        --link-primary--filter: invert(57%) sepia(87%) saturate(714%) hue-rotate(191deg) brightness(101%) contrast(101%);
+        --link-primary-hover--filter: invert(82%) sepia(9%) saturate(5217%) hue-rotate(185deg) brightness(104%) contrast(102%);
+    }
+
+    /* icon */
+    :root {
+        --icon-primary: var(--gray-10);
+        --icon-secondary: var(--gray-30);
+        --icon-on-color: var(--white);
+        --icon-on-color-disabled: rgba(var(--white--rgb), 0.25);
+        --icon-interactive: var(--white);
+        --icon-inverse: var(--gray-100);
+        --icon-disabled: rgba(var(--gray-10--rgb), 0.25);
+    }
+
+    :root {
+        --icon-primary--filter: invert(99%) sepia(2%) saturate(100%) hue-rotate(25deg) brightness(114%) contrast(91%);
+    }
+
+    /* button */
+    :root {
+        --button-primary: var(--blue-60);
+        --button-primary-hover: var(--blue-hover-60);
+        --button-primary-active: var(--blue-80);
+        --button-secondary: var(--gray-60);
+        --button-secondary-hover: var(--gray-hover-60);
+        --button-secondary-active: var(--gray-80);
+        --button-tertiary: var(--white);
+        --button-tertiary-hover: var(--gray-10);
+        --button-tertiary-active: var(--gray-30);
+        --button-danger-primary: var(--red-60);
+        --button-danger-secondary: var(--red-50);
+        --button-danger-hover: var(--red-hover-60);
+        --button-danger-active: var(--red-80);
+        --button-separator: var(--gray-100);
+        --button-disabled: var(--gray-70);
+    }
+
+    /* support */
+    :root {
+        --support-error: var(--red-50);
+        --support-success: var(--green-40);
+        --support-warning: var(--yellow);
+        --support-info: var(--blue-50);
+        --support-error-inverse: var(--red-60);
+        --support-success-inverse: var(--green-50);
+        --support-warning-inverse: var(--yellow);
+        --support-info-inverse: var(--blue-70);
+    }
+
+    /* focus */
+    :root {
+        --focus: var(--white);
+        --focus-inset: var(--gray-100);
+        --focus-inverse: var(--blue-60);
+    }
+
+    /* miscellaneous */
+    :root {
+        --interactive: var(--blue-50);
+        --highlight: var(--blue-90);
+        --toggle-off: var(--gray-60);
+        --overlay: rgba(var(--gray-100--rgb), 0.7);
+        --skeleton-element: var(--gray-70);
+        --skeleton-background: var(--gray-hover-80);
+    }
+}

@@ -1,0 +1,65 @@
+// Stable
+@use '../typography' as *;
+@use '../spacing' as *;
+@use '../themes' as *;
+
+.radio-button {
+    display: flex;
+    align-items: start;
+}
+
+.radio-button>input {
+    width: 1.25rem;
+    height: 1.25rem;
+    @include body-compact-01;
+    background: url("/assets/icons/radio-button.svg") no-repeat center / 100%;
+    cursor: pointer;
+    appearance: none;
+
+    &:checked {
+        background-image: url(/assets/icons/radio-button--checked.svg);
+    }
+
+    &:focus-visible {
+        outline: 2px solid var(--focus);
+        outline-offset: 0;
+        border-radius: 100%;
+    }
+}
+
+.radio-button>label {
+    margin-top: 1px;
+    padding-left: $spacing-03;
+    @include body-compact-01;
+    color: var(--text-primary);
+    cursor: pointer;
+}
+
+.radio-button-group {
+    display: block;
+
+    &>* {
+        margin-bottom: .5rem;
+    }
+
+    & .label {
+        @include label-01;
+        color: var(--text-secondary);
+    }
+}
+
+.radio-button-group--horizontal {
+    display: flex;
+    flex-wrap: wrap;
+
+    &>* {
+        margin-right: 1rem;
+    }
+
+    &>label {
+        width: 100%;
+        @include label-01;
+        color: var(--text-secondary);
+        margin-bottom: .5rem;
+    }
+}

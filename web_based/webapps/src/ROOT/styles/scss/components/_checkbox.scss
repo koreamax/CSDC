@@ -1,0 +1,64 @@
+// Stable
+@use '../typography';
+@use '../spacing' as *;
+@use '../themes' as *;
+
+.checkbox {
+    display: flex;
+    align-items: start;
+
+    &>input {
+        width: 1.25rem;
+        height: 1.25rem;
+        @include typography.body-compact-01;
+        background: url("/assets/icons/checkbox.svg") no-repeat center / 100%;
+        cursor: pointer;
+        appearance: none;
+
+        &:checked {
+            background-image: url(/assets/icons/checkbox--checked--filled.svg);
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--focus);
+            outline-offset: -1px;
+        }
+    }
+
+    &>label {
+        margin-top: 1px;
+        padding-left: $spacing-03;
+        @include typography.body-compact-01;
+        color: var(--text-primary);
+        cursor: pointer;
+    }
+}
+
+.checkbox-group {
+    display: block;
+
+    &>* {
+        margin-bottom: .5rem;
+    }
+
+    &>label {
+        @include typography.label-01;
+        color: var(--text-secondary);
+    }
+}
+
+.checkbox-group--horizontal {
+    display: flex;
+    flex-wrap: wrap;
+
+    &>* {
+        margin-right: 1rem;
+    }
+
+    &>label {
+        width: 100%;
+        @include typography.label-01;
+        color: var(--text-secondary);
+        margin-bottom: .5rem;
+    }
+}

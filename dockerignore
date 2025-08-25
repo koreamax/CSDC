@@ -1,0 +1,33 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# IDE
+.vscode
+.idea
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Documentation
+__reference/
+README.md
+
+# Tutorial files
+tutorial_files/
+
+# CLI examples (not needed for web)
+cli_based/
+
+# Test files
+test.txt.txt

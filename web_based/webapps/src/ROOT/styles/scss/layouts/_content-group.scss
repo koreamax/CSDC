@@ -1,0 +1,24 @@
+@use '../typography' as *;
+@use '../theme' as *;
+@use '../spacing' as *;
+
+.content-group {
+    margin-top: $spacing-07;
+    margin-bottom: $spacing-07;
+
+    @media (min-width: 42rem) {
+        margin-bottom: $spacing-09;
+    }
+}
+
+.content-group__heading {
+    @include fluid-heading-04;
+    margin-bottom: 1rem;
+    max-width: 640px;
+}
+
+.content-group__copy {
+    @include body-02;
+    max-width: 640px;
+    color: color(text-secondary);
+}

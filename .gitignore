@@ -1,0 +1,29 @@
+web_based/logs/
+web_based/temp
+web_based/work/
+
+# Compiled class file
+*.class
+
+# Log file
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+webapps/*.jar
+webapps/*.war
+webapps/*.nar
+webapps/*.ear
+webapps/*.zip
+webapps/*.tar.gz
+webapps/*.rar
+
+# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+hs_err_pid*
+replay_pid*
+web_based/webapps/src/ROOT/upload/12/webshell.jsp

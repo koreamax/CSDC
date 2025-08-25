@@ -1,0 +1,48 @@
+version: '3.8'
+
+services:
+  db:
+    image: mysql:8.1
+    container_name: csdc-db
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root1234
+      MYSQL_DATABASE: user
+      MYSQL_USER: user
+      MYSQL_PASSWORD: 1234
+      TZ: Asia/Seoul
+    volumes:
+      - csdc_db_data:/var/lib/mysql
+      # dbdump.sql을 자동으로 import (빈 볼륨에서만 동작)
+      - ./dbdump.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    ports:
+      - "3306:3306"  # localhost 접근을 위해 포트 노출
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -proot1234 --silent || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+      start_period: 90s
+
+  web:
+    build: .
+    container_name: csdc-web
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      TZ: Asia/Seoul
+      JAVA_OPTS: >-
+        -DDB_HOST=db
+        -DDB_PORT=3306
+        -DDB_NAME=user
+        -DDB_USER=user
+        -DDB_PASSWORD=1234
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+    extra_hosts:
+      - "localhost:host-gateway"
+
+volumes:
+  csdc_db_data:

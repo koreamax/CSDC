@@ -1,0 +1,275 @@
+@use 'colors' as *;
+$light_theme: (
+    // background
+    "background": $white,
+    "background-hover": rgba($gray-50, 0.12),
+    "background-active": rgba($gray-50, 0.5),
+    "background-selected": rgba($gray-50, 0.2),
+    "background-selected-hover": rgba($gray-50, 0.32),
+    "background-inverse": $gray-80,
+    "background-inverse-hover": $gray-hover-80,
+    "background-brand": $blue-60,
+
+    // layer
+    "layer-01": $gray-10,
+    "layer-02": $white,
+    "layer-03": $gray-10,
+    "layer-hover-01": $gray-hover-10,
+    "layer-hover-02": $gray-hover-10,
+    "layer-hover-03": $gray-hover-10,
+    "layer-active-01": $gray-30,
+    "layer-active-02": $gray-30,
+    "layer-active-03": $gray-30,
+    "layer-selected-01": $gray-20,
+    "layer-selected-02": $gray-20,
+    "layer-selected-03": $gray-20,
+    "layer-selected-hover-01": $gray-hover-20,
+    "layer-selected-hover-02": $gray-hover-20,
+    "layer-selected-hover-03": $gray-hover-20,
+    "layer-selected-inverse": $gray-100,
+    "layer-selected-disabled": $gray-50,
+
+    // layer-accent
+    "layer-accent-01": $gray-20,
+    "layer-accent-02": $gray-20,
+    "layer-accent-03": $gray-20,
+    "layer-accent-hover-01": $gray-hover-20,
+    "layer-accent-hover-02": $gray-hover-20,
+    "layer-accent-hover-03": $gray-hover-20,
+    "layer-accent-active-01": $gray-40,
+    "layer-accent-active-02": $gray-40,
+    "layer-accent-active-03": $gray-40,
+
+    // field
+    "field-01": $gray-10,
+    "field-02": $white,
+    "field-03": $gray-10,
+    "field-hover-01": $gray-hover-10,
+    "field-hover-02": $gray-hover-10,
+    "field-hover-03": $gray-hover-10,
+
+    // border
+    "border-interactive": $blue-60,
+    "border-subtle-00": $gray-20,
+    "border-subtle-01": $gray-30,
+    "border-subtle-02": $gray-20,
+    "border-subtle-03": $gray-30,
+    "border-subtle-selected-01": $gray-30,
+    "border-subtle-selected-02": $gray-30,
+    "border-subtle-selected-03": $gray-30,
+    "border-strong-01": $gray-50,
+    "border-strong-02": $gray-50,
+    "border-strong-03": $gray-50,
+    "border-tile-01": $gray-30,
+    "border-tile-02": $gray-40,
+    "border-tile-03": $gray-30,
+    "border-inverse": $gray-100,
+    "border-disabled": $gray-30,
+
+    // text
+    "text-primary": $gray-100,
+    "text-secondary": $gray-70,
+    "text-placeholder": $gray-40,
+    "text-on-color": $white,
+    "text-on-color-disabled": $gray-50,
+    "text-helper": $gray-60,
+    "text-error": $red-60,
+    "text-inverse": $white,
+    "text-disabled": rgba($gray-100, 0.25),
+
+    // link
+    "link-primary": $blue-60,
+    "link-primary-hover": $blue-70,
+    "link-secondary": $blue-70,
+    "link-inverse": $blue-40,
+    "link-visited": $purple-60,
+
+    // icon
+    "icon-primary": $gray-100,
+    "icon-secondary": $gray-70,
+    "icon-on-color": $white,
+    "icon-on-color-disabled": $gray-50,
+    "icon-interactive": $blue-60,
+    "icon-inverse": $white,
+    "icon-disabled": rgba($gray-100, 0.25),
+
+    // button
+    "button-primary": $blue-60,
+    "button-primary-hover": $blue-hover-60,
+    "button-primary-active": $blue-80,
+    "button-secondary": $gray-80,
+    "button-secondary-hover": $gray-hover-80,
+    "button-secondary-active": $gray-60,
+    "button-tertiary": $blue-60,
+    "button-tertiary-hover": $blue-hover-60,
+    "button-tertiary-active": $blue-80,
+    "button-danger-primary": $red-60,
+    "button-danger-secondary": $red-60,
+    "button-danger-hover": $red-hover-60,
+    "button-danger-active": $red-80,
+    "button-separator": $gray-20,
+    "button-disabled": $gray-30,
+
+    // support
+    "support-error": $red-60,
+    "support-success": $green-50,
+    "support-warning": $yellow,
+    "support-info": $blue-70,
+    "support-error-inverse": $red-50,
+    "support-success-inverse": $green-40,
+    "support-warning-inverse": $yellow,
+    "support-info-inverse": $blue-50,
+
+    // focus
+    "focus": $blue-60,
+    "focus-inset": $white,
+    "focus-inverse": $white,
+
+    // miscellaneous
+    "interactive": $blue-60,
+    "highlight": $blue-20,
+    "toggle-off": $gray-50,
+    "overlay": rgba($gray-100, 0.5),
+    "skeleton-element": $gray-30,
+    "skeleton-background": $gray-hover-10
+);
+$dark: (
+    // background
+    "background": $gray-100,
+    "background-hover": rgba($gray-50, 0.16),
+    "background-active": rgba($gray-50, 0.4),
+    "background-selected": rgba($gray-50, 0.24),
+    "background-selected-hover": rgba($gray-50, 0.32),
+    "background-inverse": $gray-10,
+    "background-inverse-hover": $gray-hover-10,
+    "background-brand": $blue-60,
+
+    // layer
+    "layer-01": $gray-90,
+    "layer-02": $gray-80,
+    "layer-03": $gray-70,
+    "layer-hover-01": $gray-hover-90,
+    "layer-hover-02": $gray-hover-80,
+    "layer-hover-03": $gray-hover-70,
+    "layer-active-01": $gray-70,
+    "layer-active-02": $gray-60,
+    "layer-active-03": $gray-50,
+    "layer-selected-01": $gray-80,
+    "layer-selected-02": $gray-70,
+    "layer-selected-03": $gray-60,
+    "layer-selected-hover-01": $gray-hover-80,
+    "layer-selected-hover-02": $gray-hover-70,
+    "layer-selected-hover-03": $gray-hover-60,
+    "layer-selected-inverse": $gray-10,
+    "layer-selected-disabled": $gray-60,
+
+    // layer-accent
+    "layer-accent-01": $gray-80,
+    "layer-accent-02": $gray-70,
+    "layer-accent-03": $gray-60,
+    "layer-accent-hover-01": $gray-hover-80,
+    "layer-accent-hover-02": $gray-hover-70,
+    "layer-accent-hover-03": $gray-hover-60,
+    "layer-accent-active-01": $gray-70,
+    "layer-accent-active-02": $gray-50,
+    "layer-accent-active-03": $gray-80,
+
+    // field
+    "field-01": $gray-90,
+    "field-02": $gray-80,
+    "field-03": $gray-70,
+    "field-hover-01": $gray-hover-90,
+    "field-hover-02": $gray-hover-80,
+    "field-hover-03": $gray-hover-70,
+
+    // border
+    "border-interactive": $blue-50,
+    "border-subtle-00": $gray-80,
+    "border-subtle-01": $gray-80,
+    "border-subtle-02": $gray-70,
+    "border-subtle-03": $gray-60,
+    "border-subtle-selected-01": $gray-70,
+    "border-subtle-selected-02": $gray-60,
+    "border-subtle-selected-03": $gray-50,
+    "border-strong-01": $gray-60,
+    "border-strong-02": $gray-50,
+    "border-strong-03": $gray-40,
+    "border-tile-01": $gray-70,
+    "border-tile-02": $gray-60,
+    "border-tile-03": $gray-50,
+    "border-inverse": $gray-10,
+    "border-disabled": rgba($gray-50, 0.5),
+
+    // text
+    "text-primary": $gray-10,
+    "text-secondary": $gray-30,
+    "text-placeholder": $gray-60,
+    "text-on-color": $white,
+    "text-on-color-disabled": rgba($white, 0.25),
+    "text-helper": $gray-50,
+    "text-error": $red-40,
+    "text-inverse": $gray-100,
+    "text-disabled": rgba($gray-10, 0.25),
+
+    // link
+    "link-primary": $blue-40,
+    "link-primary-hover": $blue-30,
+    "link-secondary": $blue-30,
+    "link-inverse": $blue-60,
+    "link-visited": $purple-40,
+
+    // icon
+    "icon-primary": $gray-10,
+    "icon-secondary": $gray-30,
+    "icon-on-color": $white,
+    "icon-on-color-disabled": rgba($white, 0.25),
+    "icon-interactive": $white,
+    "icon-inverse": $gray-100,
+    "icon-disabled": rgba($gray-10, 0.25),
+
+    // button
+    "button-primary": $blue-60,
+    "button-primary-hover": $blue-hover-60,
+    "button-primary-active": $blue-80,
+    "button-secondary": $gray-60,
+    "button-secondary-hover": $gray-hover-60,
+    "button-secondary-active": $gray-80,
+    "button-tertiary": $white,
+    "button-tertiary-hover": $gray-10,
+    "button-tertiary-active": $gray-30,
+    "button-danger-primary": $red-60,
+    "button-danger-secondary": $red-50,
+    "button-danger-hover": $red-hover-60,
+    "button-danger-active": $red-80,
+    "button-separator": $gray-100,
+    "button-disabled": $gray-70,
+
+    // support
+    "support-error": $red-50,
+    "support-success": $green-40,
+    "support-warning": $yellow,
+    "support-info": $blue-50,
+    "support-error-inverse": $red-60,
+    "support-success-inverse": $green-50,
+    "support-warning-inverse": $yellow,
+    "support-info-inverse": $blue-70,
+
+    // focus
+    "focus": $white,
+    "focus-inset": $gray-100,
+    "focus-inverse": $blue-60,
+
+    // miscellaneous
+    "interactive": $blue-50,
+    "highlight": $blue-90,
+    "toggle-off": $gray-60,
+    "overlay": rgba($gray-100, 0.7),
+    "skeleton-element": $gray-70,
+    "skeleton-background": $gray-hover-80
+);
+
+@mixin theme($theme: $light_theme) {
+    @each $name, $color in $theme {
+        --#{$name}: #{$color};
+    }
+}

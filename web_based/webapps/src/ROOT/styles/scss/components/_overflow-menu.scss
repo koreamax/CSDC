@@ -1,0 +1,15 @@
+/*
+
+Overflow menus are buttons with aria-haspopup set to “true”.
+The overflow menu is named with aria-label.
+Each menu item is an li in a ul.
+Each list item contains a button with role="menuitem" and tabindex="-1". See the ARIA authoring practices on menubutton for more considerations.
+
+
+<overflow
+*/
+.overflow-menu {}
+
+.overflow-menu__menu {
+    box-shadow: 0 2px 6px 0 rgba(0, 0, 0, 0.3);
+}

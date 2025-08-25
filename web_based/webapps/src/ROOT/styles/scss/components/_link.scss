@@ -1,0 +1,39 @@
+// Stable
+@use "../config" as *;
+@use "../typography" as *;
+@use "../theme" as *;
+
+.link {
+    --color: var(--link-primary);
+    --filter: var(--link-primary--filter);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-style: none;
+    color: var(--color);
+    cursor: pointer;
+
+    &:hover {
+        --color: var(--link-primary-hover);
+        --filter: var(--link-primary-hover--filter);
+        text-decoration: underline;
+    }
+
+    &:active {
+        --color: var(--text-primary);
+        --filter: var(--text-primary--filter);
+        text-decoration: underline;
+    }
+
+    & .icon {
+        order: 1;
+        width: 1rem;
+        height: 1rem;
+        margin-left: .5rem;
+        background: color(link-primary);
+    }
+}
+
+.link--inline {
+    text-decoration: underline;
+}

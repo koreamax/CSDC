@@ -1,0 +1,209 @@
+@use "../config" as *;
+@use "../spacing" as *;
+@use "../typography" as *;
+@use "form";
+
+/*
+The dropdown and multiselect variant use a button with aria-haspopup="listbox".
+The combo box uses an input with role="combo box", aria-autocomplete="list", aria-haspopup="listbox" and autocomplete="off".
+The combo box uses aria-controls for a div with role="listbox".
+All variants use aria-expanded to track the state of the listbox.
+See the ARIA authoring practices for combo box for more considerations.
+
+*/
+/* DROPDOWN */
+.dropup,
+.dropend,
+.dropdown,
+.dropstart,
+.dropup-center,
+.dropdown-center {
+    position: relative;
+    display: flex;
+    --height: #{$spacing-09};
+    flex-wrap: wrap;
+}
+
+.dropdown__field {
+    @extend .field;
+    color: var(--text-primary);
+    background-color: var(--field);
+    appearance: none;
+    cursor: pointer;
+}
+
+.dropdown__chevron {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: calc(var(--height) * -1);
+    width: var(--height);
+    height: var(--height);
+    pointer-events: none;
+
+    &>img {
+        width: 1rem;
+        height: 1rem;
+        filter: var(--icon-secondary--filter);
+    }
+}
+
+.dropdown__menu {
+    position: absolute;
+    z-index: 1000;
+    display: none;
+    width: 100%;
+    min-width: 10rem;
+    font-size: var(--dropdown-menu-option-text-font-size);
+    color: var(--bs-dropdown-color);
+    text-align: left;
+    list-style: none;
+    background-color: var(--layer);
+    background-clip: padding-box;
+    border: var(--bs-dropdown-border-width) solid var(--bs-dropdown-border-color);
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 6px 0 rgba(0, 0, 0, .2);
+    overflow: hidden;
+}
+
+.dropdown__option {
+    color: var(--text-secondary);
+    display: flex;
+    width: 100%;
+    height: 3rem;
+    padding: var(--bs-dropdown-item-padding-y) var(--bs-dropdown-item-padding-x);
+    clear: both;
+    font-weight: 400;
+    text-align: inherit;
+    text-decoration: none;
+    white-space: nowrap;
+    background-color: transparent;
+    border: 0;
+
+    &:hover {
+        background-color: var(--layer-hover);
+    }
+}
+
+.dropdown__option>* {
+    appearance: none;
+    border: none;
+    display: flex;
+    width: 100%;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    justify-content: left;
+    align-items: center;
+    border-top: 1px solid var(--border-subtle-01);
+    background: none;
+    color: color(text-primary);
+}
+
+.dropdown__option:first-of-type>* {
+    border-top-color: transparent;
+}
+
+.dropdown-toggle {
+    display: flex !important;
+    align-content: center;
+    flex-wrap: unset;
+    white-space: nowrap;
+}
+
+.dropdown-toggle::after {
+    content: "";
+    display: inline-flex;
+    width: 1rem;
+    height: 1.5rem;
+    margin-left: 0.5rem;
+    padding: 0;
+    color: var(--text-secondary);
+    background-clip: padding-box;
+    background-image: url("../../../assets/icons/chevron--down.svg");
+    filter: var(--icon-primary--filter);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 1rem 1rem;
+}
+
+.dropdown-toggle.show::after {
+    background-image: url("../../../assets/icons/chevron--up.svg");
+}
+
+.dropdown-toggle:empty::after {
+    margin-left: 0;
+}
+
+/* DROPDOWN MENU */
+.dropdown-menu {
+    --bs-dropdown-zindex: 1000;
+    --bs-dropdown-min-width: 10rem;
+    --bs-dropdown-padding-x: 0;
+    --bs-dropdown-padding-y: 0;
+    --bs-dropdown-spacer: 0.125rem;
+    --bs-dropdown-font-size: 1rem;
+    --bs-dropdown-color: var(--bs-body-color);
+    --bs-dropdown-bg: var(--bs-body-bg);
+    --bs-dropdown-border-color: var(--bs-border-color-translucent);
+    --bs-dropdown-border-radius: var(--bs-border-radius);
+    --bs-dropdown-border-width: var(--bs-border-width);
+    --bs-dropdown-inner-border-radius: calc(var(--bs-border-radius) - var(--bs-border-width));
+    --bs-dropdown-divider-bg: var(--bs-border-color-translucent);
+    --bs-dropdown-divider-margin-y: 0.5rem;
+    --bs-dropdown-box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    --bs-dropdown-link-color: var(--bs-body-color);
+    --bs-dropdown-link-hover-color: var(--bs-body-color);
+    --bs-dropdown-link-hover-bg: var(--bs-tertiary-bg);
+    --bs-dropdown-link-active-color: #fff;
+    --bs-dropdown-link-active-bg: #0d6efd;
+    --bs-dropdown-link-disabled-color: var(--bs-tertiary-color);
+    --bs-dropdown-item-padding-x: 1rem;
+    --bs-dropdown-item-padding-y: 0;
+    --bs-dropdown-header-color: #6c757d;
+    --bs-dropdown-header-padding-x: 1rem;
+    --bs-dropdown-header-padding-y: 0.5rem;
+    --dropdown-menu-option-text-font-size: var(--font-size-100);
+    --dropdown-label: var(--text-secondary);
+    --dropdown-field-text: var(--text-primary);
+    --dropdown-field-text-prompt: var(--text-helper);
+    --dropdown-helper-text: var(--text-helper);
+    --dropdown-menu-option-text: var(--text-secondary);
+    --dropdown-menu-option-bg: var(--layer);
+    --dropdown-menu-option-hover-bg: var(--layer-hover);
+    --dropdown-menu-box-shadow: 0 2px 6px 0 rgba(0, 0, 0, 0.3);
+    position: absolute;
+    z-index: var(--bs-dropdown-zindex);
+    display: none;
+    min-width: var(--bs-dropdown-min-width);
+    padding: var(--bs-dropdown-padding-y) var(--bs-dropdown-padding-x);
+    margin: 0;
+    font-size: var(--dropdown-menu-option-text-font-size);
+    color: var(--bs-dropdown-color);
+    text-align: left;
+    list-style: none;
+    background-color: var(--dropdown-menu-option-bg);
+    background-clip: padding-box;
+    border: var(--bs-dropdown-border-width) solid var(--bs-dropdown-border-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--dropdown-menu-box-shadow);
+    overflow: hidden;
+}
+
+.dropdown__menu.show {
+    display: block;
+}
+
+.dropdown-header {
+    display: block;
+    padding: var(--bs-dropdown-header-padding-y) var(--bs-dropdown-header-padding-x);
+    margin-bottom: 0;
+    font-size: 0.875rem;
+    color: var(--bs-dropdown-header-color);
+    white-space: nowrap;
+}
+
+.dropdown-item-text {
+    display: block;
+    padding: var(--bs-dropdown-item-padding-y) var(--bs-dropdown-item-padding-x);
+    color: var(--bs-dropdown-link-color);
+}

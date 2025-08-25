@@ -1,0 +1,14 @@
+@mixin breakpoint-lg {
+  @media (min-width: 66rem) {
+    @content;
+  }
+}
+
+@media (min-width: 82rem) {
+  .hero__title {
+    font-size: 3.75rem;
+    line-height: 4.375rem;
+  }
+}
+
+@media (min-width: 99rem) {}

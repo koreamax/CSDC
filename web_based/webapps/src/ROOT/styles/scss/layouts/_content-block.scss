@@ -1,0 +1,80 @@
+@use '../typography';
+@use '../grid';
+@use '../themes' as *;
+@use '../spacing' as *;
+
+// type: 12
+// nested: true
+.content-block {
+    @include grid.subgrid;
+
+    &__main {
+        @include grid.col;
+        @include grid.col-sm-span-4;
+        @include grid.col-md-span-8;
+        @include grid.col-lg-span-12;
+    }
+}
+
+// type: 8-4
+// nested: true
+.content-block--aside {
+    @extend .content-block;
+
+    &>.content-block__main {
+        @include grid.col;
+        @include grid.col-sm-span-4;
+        @include grid.col-md-span-8;
+        @include grid.col-lg-span-8;
+    }
+
+    &>.content-block__aside {
+        @include grid.col;
+        @include grid.col-sm-span-4;
+        @include grid.col-md-span-8;
+        @include grid.col-lg-span-4;
+        @include grid.col-lg-start-9;
+    }
+}
+
+.content-block__main,
+.content-block__aside {
+    padding-top: $spacing-07;
+    padding-bottom: $spacing-10;
+
+    @media (min-width: 42rem) {
+        padding-bottom: $spacing-12;
+    }
+
+    @media (min-width: 66rem) {
+        padding-top: $spacing-10;
+        padding-bottom: $spacing-13;
+    }
+}
+
+.content-block {
+    &__heading {
+        @include typography.fluid-heading-05;
+        margin-bottom: 32px;
+        max-width: 640px;
+    }
+
+    &__copy {
+        @include typography.fluid-heading-03;
+        color: color(text-secondary);
+        margin-bottom: 32px;
+        max-width: 640px;
+    }
+}
+
+@mixin test {
+    .content-block {
+        background-color: #f6f2ff;
+        outline: 1px dashed #be95ff;
+
+        &>* {
+            background: #fff;
+            box-shadow: 0 0 0 1px #bb8eff;
+        }
+    }
+}

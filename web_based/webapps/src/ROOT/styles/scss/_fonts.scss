@@ -1,0 +1,10 @@
+// Stable
+@use "typography" as *;
+
+@font-face {
+    font-family: "Pretendard Variable";
+    font-weight: 45 920;
+    font-style: normal;
+    font-display: swap;
+    src: url("/assets/fonts/variable/woff2/PretendardVariable.woff2") format("woff2-variations");
+}

@@ -1,0 +1,36 @@
+@use "scss/compat";
+//
+// carbon for reference
+//
+// @forward 'scss/config';
+// @forward 'scss/spacing';
+// @forward 'scss/colors' hide $white;
+// @forward 'scss/motion';
+// @forward 'scss/type';
+// @forward 'scss/themes';
+// @forward 'scss/theme';
+
+// @use 'scss/reset';
+// @forward 'scss/fonts';
+// @forward 'scss/grid';
+// @forward 'scss/layer';
+// @forward 'scss/layout';
+// @forward 'scss/zone';
+// @use 'scss/components';
+//
+// @forward "scss/config";
+@forward "scss/spacing";
+@forward "scss/colors";
+@forward 'scss/themes';
+@forward 'scss/theme';
+@use 'scss/reset';
+@forward "scss/typography";
+@forward "scss/fonts";
+@forward "scss/grid";
+@forward "scss/icons";
+@use "scss/components";
+@use "scss/layouts";
+
+:root {
+    --border-radius: 0.5rem;
+}

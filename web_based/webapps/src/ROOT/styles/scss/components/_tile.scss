@@ -1,0 +1,71 @@
+@use '../theme' as *;
+
+.tile {
+    background-color: var(--layer);
+    padding: 1rem;
+    border-radius: var(--border-radius);
+    margin-top: .5rem;
+}
+
+.tile--clickable {
+    border: 1px solid color(border-tile-01);
+}
+
+.tile--clickable:hover {
+    background-color: var(--layer-hover);
+}
+
+.tile__eyebrow {
+    font-size: .875rem;
+    font-weight: 400;
+    line-height: 1.28572;
+    letter-spacing: .16px;
+    margin-bottom: .25rem;
+    margin-top: 0;
+    color: var(--text-secondary);
+}
+
+.tile__title {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.375;
+    letter-spacing: 0;
+    margin-bottom: 4rem;
+}
+
+.tile__bottom-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.tile__copy p {
+    color: var(--text-secondary);
+    margin-top: 0;
+    margin-bottom: .5rem;
+    font-size: .875rem;
+    font-weight: 400;
+    line-height: 1.28572;
+    letter-spacing: .16px;
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: .5rem;
+}
+
+.tile__copy p:last-child {
+    margin-bottom: 0;
+}
+
+.tile .icon {
+    width: 1rem;
+    height: 1rem;
+    margin-right: 1rem;
+    background: color(icon-secondary);
+}
+
+.tile__link .icon {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin: 0;
+    background: color(link-primary);
+}

@@ -1,0 +1,64 @@
+:root {
+    --layer: var(--layer-01);
+    --layer-hover: var(--layer-hover-01);
+    --layer-active: var(--layer-active-01);
+    --layer-selected: var(--layer-selected-01);
+    --layer-selected-hover: var(--layer-selected-hover-01);
+    --layer-accent: var(--layer-accent-01);
+    --layer-accent-hover: var(--layer-accent-hover-01);
+    --layer-accent-active: var(--layer-accent-active-01);
+    --field: var(--field-01);
+    --field-hover: var(--field-hover-01);
+    --border-subtle: var(--border-subtle-00);
+    --border-subtle-selected: var(--border-subtle-selected-00);
+    --border-strong: var(--border-strong-00);
+    --border-tile: var(--border-tile-00);
+    background-color: var(--background);
+}
+
+.layer-01 {
+    --layer: var(--layer-02);
+    --layer-hover: var(--layer-hover-02);
+    --layer-active: var(--layer-active-02);
+    --layer-selected: var(--layer-selected-02);
+    --layer-selected-hover: var(--layer-selected-hover-02);
+    --layer-accent: var(--layer-accent-02);
+    --layer-accent-hover: var(--layer-accent-hover-02);
+    --layer-accent-active: var(--layer-accent-active-02);
+    --field: var(--field-02);
+    --field-hover: var(--field-02);
+    --border-subtle: var(--border-subtle-01);
+    --border-subtle-selected: var(--border-subtle-selected-01);
+    --border-strong: var(--border-strong-01);
+    --border-tile: var(--border-tile-01);
+    background-color: var(--layer-01);
+    contain: layout;
+}
+
+.layer-02 {
+    --layer: var(--layer-03);
+    --layer-hover: var(--layer-hover-03);
+    --layer-active: var(--layer-active-03);
+    --layer-selected: var(--layer-selected-03);
+    --layer-selected-hover: var(--layer-selected-hover-03);
+    --layer-accent: var(--layer-accent-03);
+    --layer-accent-hover: var(--layer-accent-hover-03);
+    --layer-accent-active: var(--layer-accent-active-03);
+    --field: var(--field-03);
+    --field-hover: var(--field-03);
+    --border-subtle: var(--border-subtle-02);
+    --border-subtle-selected: var(--border-subtle-selected-02);
+    --border-strong: var(--border-strong-02);
+    --border-tile: var(--border-tile-02);
+    background-color: var(--layer-02);
+    contain: layout;
+}
+
+.layer-03 {
+    --border-subtle: var(--border-subtle-03);
+    --border-subtle-selected: var(--border-subtle-selected-03);
+    --border-strong: var(--border-strong-03);
+    --border-tile: var(--border-tile-03);
+    background-color: var(--layer-03);
+    contain: layout;
+}

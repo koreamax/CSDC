@@ -1,0 +1,17 @@
+@use "themes";
+
+:root {
+    @include themes.theme(themes.$light_theme);
+
+    @media (prefers-color-scheme: dark) {
+        @include themes.theme(themes.$dark);
+    }
+}
+
+[data-theme="dark"] {
+    @include themes.theme(themes.$dark);
+}
+
+@function color($token) {
+    @return var(--#{$token});
+}

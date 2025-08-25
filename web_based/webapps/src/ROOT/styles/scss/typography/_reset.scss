@@ -1,0 +1,70 @@
+@import "styles";
+
+html {
+    font-size: 100%;
+}
+
+body {
+    font-weight: 400;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+h1, .h1 {
+    @include heading-06;
+}
+
+h2, .h2 {
+    @include heading-05;
+}
+
+h3, .h3 {
+    @include heading-04;
+}
+
+h4, .h4 {
+    @include heading-03;
+}
+
+h5, .h5 {
+    @include heading-02;
+}
+
+h6, .h6 {
+    @include heading-01;
+}
+
+p {
+    @include body-02;
+}
+
+a {
+    color: var(--link-primary, #0062fe);
+}
+
+em {
+    font-style: italic;
+}
+
+:root {
+    --font-family-sans-serif: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+    --font-family-serif: "IBM Plex Serif", Georgia, Times, serif;
+    --font-family-monospace: "IBM Plex Mono", Menlo, "DejaVu Sans Mono", "biutstream Vera Sans Mono", Courier, monospace;
+    --font-family: var(--font-family-sans-serif);
+}
+
+body {
+    font-family: var(--font-family);
+    @include body-compact-01;
+    word-break: keep-all;
+    color: var(--text-primary);
+}
+
+code {
+    font-family: var(--font-family-monospace);
+}
+
+strong {
+    font-weight: 600;
+}

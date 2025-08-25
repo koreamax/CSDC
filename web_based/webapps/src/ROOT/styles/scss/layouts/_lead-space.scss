@@ -1,0 +1,46 @@
+@use '../typography' as *;
+@use '../grid';
+@use '../theme' as *;
+@use '../spacing' as *;
+
+.lead-space-wrapper {
+    background-image: url(/assets/images/hero-img.jpg);
+    background-size: cover;
+    background-position: 75% 75%;
+    width: 100%;
+}
+
+.lead-space-wrapper.worm-hole {
+    background-image: url(/assets/images/worm-hole.jpg);
+}
+
+.lead-space--super {
+    @include grid.grid;
+    height: 40rem;
+    padding: 2rem;
+    justify-content: space-between;
+    grid-template-rows: auto min-content;
+}
+
+.lead-space__header {
+    @include grid.col;
+    @include grid.col-span-12;
+}
+
+.lead-space__heading {
+    @include fluid-heading-06;
+    font-family: 'Monda';
+    letter-spacing: -0.04em;
+    color: color(text-on-color);
+}
+
+.lead-space__footer {
+    @include grid.col;
+    @include grid.col-span-12;
+}
+
+.lead-space__copy {
+    @include fluid-paragraph-01;
+    color: color(text-on-color);
+    margin-bottom: 2rem;
+}

@@ -1,0 +1,55 @@
+@use '../typography' as *;
+@use '../grid';
+@use '../themes' as *;
+@use '../spacing' as *;
+
+.content-item-horizontal--thumbnail {
+    @include grid.subgrid;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    border-top: 1px solid var(--border-subtle);
+}
+
+.content-item__heading {
+    @include heading-03;
+    @include grid.col;
+    @include grid.col-sm-span-4;
+    padding-right: 2rem;
+}
+
+.content-item__copy {
+    @include body-02;
+    @include grid.col;
+    @include grid.col-sm-span-4;
+    @include grid.col-md-start-1;
+    @include grid.col-lg-start-5;
+    padding-right: 2rem;
+}
+
+.content-item__image {
+    @include grid.col;
+    @include grid.col-sm-span-4;
+    @include grid.col-md-start-5;
+    @include grid.col-lg-start-9;
+
+    @media (min-width: 42rem) {
+        grid-row: 1 / span 3;
+    }
+
+    &>img {
+        aspect-ratio: 4 / 3;
+        width: 100%;
+    }
+}
+
+@mixin test {
+    .content-item-horizontal--thumbnail {
+        background-color: #d6f9f9;
+        outline: 1px dashed #42be65;
+
+        &>* {
+            background: #fff;
+            box-shadow: 0 0 0 1px #20d5d2;
+        }
+    }
+}
